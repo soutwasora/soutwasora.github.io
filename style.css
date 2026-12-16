@@ -1,0 +1,8 @@
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif;background:linear-gradient(160deg,#1e1b4b,#7c2d12);color:#fff;min-height:100vh;display:flex;align-items:center;justify-content:center}
+main{max-width:420px;padding:32px 24px;text-align:center}
+.logo{font-size:64px}
+h1{font-size:24px;line-height:1.5;margin:12px 0 8px}
+p{color:#e5e7eb;font-size:16px;line-height:1.6}
+.btn{display:block;margin:14px 0;padding:16px;border-radius:14px;border:2px solid #fbbf24;color:#fff;text-decoration:none;font-weight:bold;font-size:17px}
+.btn.primary{background:#25D366;border-color:#25D366}
+.note{font-size:13px;color:#cbd5e1}
