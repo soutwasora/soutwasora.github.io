@@ -6,3 +6,6 @@ p{color:#e5e7eb;font-size:16px;line-height:1.6}
 .btn{display:block;margin:14px 0;padding:16px;border-radius:14px;border:2px solid #fbbf24;color:#fff;text-decoration:none;font-weight:bold;font-size:17px}
 .btn.primary{background:#25D366;border-color:#25D366}
 .note{font-size:13px;color:#cbd5e1}
+.help{background:rgba(255,255,255,.08);border:1px solid rgba(251,191,36,.5);border-radius:14px;padding:6px 14px;text-align:right}
+.help p{font-size:14px;margin:8px 0}
+.help.alert{border-color:#fbbf24;background:rgba(251,191,36,.18)}
