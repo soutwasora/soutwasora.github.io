@@ -42,4 +42,16 @@
   if (!isAndroid) {
     document.getElementById('note').textContent = 'البرنامج متاح على أندرويد بس حالياً.';
   }
+
+  // لو داس «افتح» والصفحة لسه ظاهرة بعد ثانيتين، يبقى البرنامج مش متثبّت أو نسخته قديمة
+  open.addEventListener('click', function () {
+    setTimeout(function () {
+      if (document.visibilityState === 'visible') {
+        var help = document.getElementById('help');
+        help.className = 'help alert';
+        document.getElementById('note').textContent = 'شكل البرنامج مش عندك أو محتاج تحديث 👆';
+        help.scrollIntoView({ behavior: 'smooth' });
+      }
+    }, 2500);
+  });
 })();
