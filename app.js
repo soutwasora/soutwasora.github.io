@@ -4,6 +4,7 @@
   var here = location.href;
   var params = new URLSearchParams(location.search);
   var isResult = location.pathname.indexOf('/r') === 0;
+  var isQuote = location.pathname.indexOf('/e') === 0; // «رد بإفيه»
 
   // Google Play مع referrer: البرنامج يقرأه بعد التثبيت ويفتح التحدّي على طول
   var play = 'https://play.google.com/store/apps/details?id=' + PKG +
@@ -22,7 +23,15 @@
   var heading = document.getElementById('heading');
   var sub = document.getElementById('sub');
 
-  if (isResult) {
+  if (isQuote) {
+    var from = clean(params.get('n'), 20) || 'صاحبك';
+    if (params.get('a')) {
+      heading.textContent = (clean(params.get('p'), 20) || 'صاحبك') + ' رد على ' + from + ' بإفيه! 😂';
+      sub.textContent = 'اسمع الاتنين ورد إنت كمان.';
+    } else {
+      heading.textContent = from + ' بعتلك إفيه! 🎬';
+    }
+  } else if (isResult) {
     var p = clean(params.get('p'), 20) || 'صاحبك';
     heading.textContent = p + ' جاب ' + (parseInt(params.get('k'), 10) || 0) + '/' + (parseInt(params.get('q'), 10) || 0) + ' في تحدّيك 😎';
     sub.textContent = 'افتح الرابط من البرنامج علشان النتيجة تتسجّل في «تحدّياتي».';
