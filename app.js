@@ -25,7 +25,10 @@
 
   if (isQuote) {
     var from = clean(params.get('n'), 20) || 'صاحبك';
-    if (params.get('a')) {
+    if (params.get('k') === 'act') { // «تحدّي التمثيل»
+      heading.textContent = from + ' بيتحداك تمثّل! 🎬';
+      sub.textContent = 'اسمع الإفيه ومثّله أحسن منه 😏';
+    } else if (params.get('a')) {
       heading.textContent = (clean(params.get('p'), 20) || 'صاحبك') + ' رد على ' + from + ' بإفيه! 😂';
       sub.textContent = 'اسمع الاتنين ورد إنت كمان.';
     } else {
